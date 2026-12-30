@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# `System.out.println("Hello World! I'm Rital");`
+ <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=4000&pause=1500&color=D75555&center=true&vCenter=true&repeat=true&width=680&height=70&separator=%7C&lines=System.out.println%28%22Hello%20World%21%20I%27m%20Rital%22%29%3B" alt="Typing SVG" />
 
 **Computer Science Student @ Umm Al-Qura University**
 
