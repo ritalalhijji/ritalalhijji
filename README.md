@@ -78,7 +78,7 @@ A Java-based academic project for managing books, members, and borrowing operati
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ritalalhijji&show_icons=true&theme=transparent&title_color=A51519&icon_color=A51519&hide_border=true" />
+<img src="https://github-stats-extended.vercel.app/api?username=ritalalhijji&show_icons=true&disable_animations=false&bg_color=172033&title_color=F7F1E5&text_color=F7F1E5&icon_color=D75555&ring_color=D75555&hide_border=true" alt="GitHub Statistics" />
 
 </div>
 
